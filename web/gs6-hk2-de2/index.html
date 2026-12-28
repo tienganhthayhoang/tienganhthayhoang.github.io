@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Grade 6 – Semester 2 practice test 2</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#eef2fb;color:#1f2f5c;font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}main{max-width:560px;margin:0 auto;padding:20px 16px 40px}h1{font-size:24px;line-height:1.25;margin:0 0 4px}p{margin:0 0 18px}section{background:#fff;border:1px solid #c9d3ea;border-radius:14px;padding:16px}h2{font-size:19px;margin:0 0 12px}audio{display:block;width:100%;height:54px;margin:0 0 14px}button{font:inherit;font-weight:700;border-radius:12px;min-height:60px;width:100%;border:2px solid #1f4fbf;background:#fff;color:#1f4fbf;touch-action:manipulation;cursor:pointer}#play{background:#1f4fbf;color:#fff;font-size:22px;min-height:72px;margin:0 0 12px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}</style></head>
+<body><main>
+<h1>Grade 6 – Semester 2 practice test 2</h1>
+<p>Tiếng Anh Thầy Hoàng</p>
+<section><h2>Listening: Questions 1–6</h2>
+<p>Press Play once. You will hear the conversation twice.</p>
+<audio controls preload="metadata" src="track1.mp3"></audio>
+<button id="play" type="button">Play</button>
+<div class="row"><button id="back" type="button">Back 10 s</button><button id="next" type="button">Forward 10 s</button></div>
+</section>
+</main><script>
+const a=document.querySelector('audio'),$=i=>document.getElementById(i),tua=d=>{a.currentTime=Math.max(0,Math.min(a.duration||0,a.currentTime+d))};
+$('play').onclick=()=>a.paused?a.play():a.pause();$('back').onclick=()=>tua(-10);$('next').onclick=()=>tua(10);
+a.onplay=()=>$('play').textContent='Pause';a.onpause=()=>$('play').textContent='Play';
+</script></body></html>
